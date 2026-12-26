@@ -21,7 +21,7 @@ jobs:
             17
             21
       - name: Extract source
-        run: unzip -q WatchNav-v4-source.zip -d project
+        run: unzip -q WatchNav-v4-source.zip -d project && sed -i 's/\r$//' project/gradlew
       - name: Compile patch
         working-directory: project
         run: bash gradlew :patches:buildAndroid --no-daemon --console=plain
