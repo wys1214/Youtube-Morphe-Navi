@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-27T01:16:46",
-  "description": "Intercept matching PivotBar visibility, translation and alpha calls. Pin navigation during minimization and fullscreen except Android PiP. Request system navigation visibility. Device testing pending.",
-  "download_url": "https://github.com/wys1214/Youtube-Morphe-Navi/releases/download/v4.11.1/Youtube-Morphe-Navi-v4.11.1.mpp",
+  "created_at": "2026-12-27T01:31:16",
+  "description": "Filter navigation hide requests in the active window and raise the real bottom bar during player transitions. Android PiP is excluded. Device testing pending.",
+  "download_url": "https://github.com/wys1214/Youtube-Morphe-Navi/releases/download/v4.12.0/Youtube-Morphe-Navi-v4.12.mpp",
   "signature_download_url": "",
-  "version": "4.11.1"
+  "version": "4.12.0"
 }
