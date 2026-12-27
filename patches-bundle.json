@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-27T00:09:13",
-  "description": "Limit downward miniplayer movement while scrolling. Use an opaque black navigation background and extend its top edge by 1.5 dp during portrait playback.",
-  "download_url": "https://github.com/wys1214/Youtube-Morphe-Navi/releases/download/v4.9.0/Youtube-Morphe-Navi-v4.9.mpp",
+  "created_at": "2026-12-27T00:28:37",
+  "description": "Remove manual player view offsets. Use Morphe 2.8.0 scroll and miniplayer controller hooks. Keep navigation visible during non-fullscreen transitions.",
+  "download_url": "https://github.com/wys1214/Youtube-Morphe-Navi/releases/download/v4.10.0/Youtube-Morphe-Navi-v4.10.mpp",
   "signature_download_url": "",
-  "version": "4.9.0"
+  "version": "4.10.0"
 }
