@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-27T01:31:16",
-  "description": "Filter navigation hide requests in the active window and raise the real bottom bar during player transitions. Android PiP is excluded. Device testing pending.",
-  "download_url": "https://github.com/wys1214/Youtube-Morphe-Navi/releases/download/v4.12.0/Youtube-Morphe-Navi-v4.12.mpp",
+  "created_at": "2026-12-27T01:44:01",
+  "description": "Restore single-child footer geometry based on YouTube 19.16.39. Constrain watch backdrop and minimized player bounds during layout. Overrides Morphe floating navigation adjustments on matching builds. Device testing pending.",
+  "download_url": "https://github.com/wys1214/Youtube-Morphe-Navi/releases/download/v4.13.0/Youtube-Morphe-Navi-v4.13.mpp",
   "signature_download_url": "",
-  "version": "4.12.0"
+  "version": "4.13.0"
 }
